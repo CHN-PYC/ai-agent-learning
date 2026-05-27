@@ -1,0 +1,10 @@
+com\example\agent\LocalAiAgentApplication.class
+com\example\agent\dto\ProjectAnalyzeRequest.class
+com\example\agent\dto\AgentChatRequest.class
+com\example\agent\service\PythonAiServiceClient$NamedByteArrayResource.class
+com\example\agent\controller\AiAgentController.class
+com\example\agent\service\PythonAiServiceClient.class
+com\example\agent\config\WebClientConfig.class
+com\example\agent\dto\ApiResponse.class
+com\example\agent\dto\BuildRagRequest.class
+com\example\agent\config\AiServiceProperties.class
