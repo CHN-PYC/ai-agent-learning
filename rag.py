@@ -1,12 +1,15 @@
 import os
 
+from dotenv import load_dotenv
 from langchain_community.document_loaders import  PyPDFLoader, TextLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import Chroma
 from langchain_community.embeddings import HuggingFaceEmbeddings
 
-DB_DIR="./chroma_db"
-MODULE_NAME="sentence-transformers/all-MiniLM-L6-v2"
+load_dotenv()
+
+DB_DIR = os.getenv("CHROMA_DB_DIR", "./chroma_db")
+MODULE_NAME = os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
 
 def get_embeddings():
     return HuggingFaceEmbeddings(model_name=MODULE_NAME)
